@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Food Safety Inspection Report",
+  "description": "A comprehensive mobile-first food safety inspection report application with observation logging, photo attachments, and digital sign-off.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
